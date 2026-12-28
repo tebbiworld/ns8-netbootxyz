@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- netboot.xyz 0.7.6-nbxyz27 → 0.7.6-nbxyz30 (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - netboot.xyz 0.7.6-nbxyz24 → 0.7.6-nbxyz27 (automatic upstream update).
